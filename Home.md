@@ -5,6 +5,7 @@
 ***
 
 * Fabio Alejandro Camargo Díaz
+<img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/FabioCamargo.png?raw=true" width="200px" height="200px">
 
 ![FabioCamargo](https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/FabioCamargo.png =100x200)
 
