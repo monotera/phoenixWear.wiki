@@ -4,7 +4,7 @@
 ### Integrantes
 ***
 
-* Fabio Alejandro Camargo Díaz
+* <h1>Fabio Alejandro Camargo Díaz</h1>
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/FabioCamargo.png?raw=true" width="200px" height="200px">
 
   Fabio Alejandro, Camargo Díaz estudiante de Ingeniería de Sistemas y Ciencia de datos de la Pontificia Universidad Javeriana
