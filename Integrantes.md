@@ -17,7 +17,7 @@
   Edad: 21<br/>
   Lenguajes de programación:  C, C++, Java, SQL, F#, Julia, Latex, MATLAB, MIPS Assembly, Prolog, Python, R <br/>
   Areas de interes: Analisis de datos, Inteligencia artificial, Sistemas de información y gestión<br/>
-  Pasatiempos: Ver series, Leer libros, Aprendizaje autonomo<br/>
+  Pasatiempos: Ver series, Leer libros, Aprendizaje autonomo, League of legends (Platino)<br/>
   Genero de musica preferido: Metal<br/>
 * <h3>Camilo Andrés García Silva</h3>
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/CamiloGarcia.png?raw=true" width="200px" height="200px">
