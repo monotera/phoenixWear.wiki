@@ -13,7 +13,12 @@
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/CarlosAErazo.png?raw=true" width="200px" height="200px">
 
 
-  Carlos Andres Erazo Garzon, estudiante de Ingeniería de Sistemas. Pontificia Universidad Javeriana.
+  Carlos Andres Erazo Garzon, estudiante de Ingeniería de Sistemas. Pontificia Universidad Javeriana.<br/>
+  Edad: 21<br/>
+  Lenguajes de programación:  C, C++, Java, SQL, F#, Julia, Latex, MATLAB, MIPS Assembly, Prolog, Python, R <br/>
+  Areas de interes: Analisis de datos, Inteligencia artificial, Sistemas de información y gestión<br/>
+  Pasatiempos: Ver series, Leer libros, Aprendizaje autonomo<br/>
+  Genero de musica preferido: Metal<br/>
 * <h3>Camilo Andrés García Silva</h3>
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/CamiloGarcia.png?raw=true" width="200px" height="200px">
 
@@ -21,8 +26,12 @@
 * <h3>Nelson Alejandro Mosquera Barrera</h3>
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/NelsonMosquera.png?raw=true" width="200px" height="200px">
 
-  Nelson Mosquera, estudiante de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
- 
+  Nelson Mosquera, estudiante de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.<br/>
+  Edad: 22<br/>
+  Experiencia: C, C++, JAVA, SQL, MONGODB, HTML, CSS, JS, VUE.JS, SASS, NODE.JS, PYTHON, MIPS assembly<br/>
+  Areas de interés: Inteligencia artificial, ciberseguridad, desarrollo de software<br/>
+  Pasatiempos: ver series, parkour, montar cicla<br/>
+  Género de música preferido: Rock<br/>
 * <h3>Paula Juliana Rojas Naranjo</h3>
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/PaulaJRojas.png?raw=true" width="200px" height="200px">
 
