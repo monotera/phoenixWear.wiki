@@ -37,6 +37,7 @@ Género preferido: Pe-perreito<br>
   Areas de interés: Inteligencia artificial, ciberseguridad, desarrollo de software<br/>
   Pasatiempos: ver series, parkour, montar cicla<br/>
   Género de música preferido: Rock<br/>
+[Página de presentación y contacto(Aún en desarrollo)](https://nelson-mosquera.herokuapp.com/)
 * <h3>Paula Juliana Rojas Naranjo</h3>
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/PaulaJRojas.png?raw=true" width="200px" height="200px">
 
