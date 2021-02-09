@@ -7,7 +7,11 @@
 * <h3>Fabio Alejandro Camargo Díaz</h3>
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/FabioCamargo.png?raw=true" width="200px" height="200px">
 
-  Fabio Alejandro Camargo Díaz, estudiante de Ingeniería de Sistemas y Ciencia de datos de la Pontificia Universidad Javeriana
+   Fabio Alejandro Camargo Díaz, estudiante de Ingeniería de Sistemas y Ciencia de datos de la Pontificia Universidad Javeriana<br>
+Edad: 20 años.<br>
+Lenguajes de programación: Java, Python, C++, Processing, SQL, Octave.<br>
+Pasatiempos: Leer, cocinar y dedicar tiempo al autoaprendizaje<br>
+<a href="https://alejo2300.github.io/MyPresentationPage/"> Página de presentación y contacto</a><br>
 * <h3>Carlos Andrés Erazo Garzón</h3>
 
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/CarlosAErazo.png?raw=true" width="200px" height="200px">
