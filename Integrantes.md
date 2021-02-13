@@ -31,7 +31,7 @@ Género preferido: Pe-perreito<br>
 
   Nelson Mosquera, estudiante de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.<br/>
   Edad: 22<br/>
-  Experiencia: C, C++, JAVA, SQL, Flutter, MONGODB, HTML5, CSS3, JS, VUE.JS, SASS, NODE.JS, PYTHON, MIPS assembly, Latex, Git, Make, Cmake, EJS, Vim<br/>
+  Experiencia: C, C++, JAVA, SQL, Flutter, MONGODB, HTML5, CSS3, SASS, JS, VUE.JS, EJS, NODE.JS, PYTHON, MIPS assembly, Latex, Git, Make, Cmake, Vim<br/>
   Areas de interés: Inteligencia artificial, ciberseguridad, desarrollo de software<br/>
   Pasatiempos: ver series, parkour, montar cicla<br/>
   Género de música preferido: Rock<br/>
