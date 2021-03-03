@@ -37,7 +37,7 @@
   Edad: 20 años<br/>
   Skills: C++, Java, HTML, CSS, JavaScript, UX/UI Design, Problem Solving, SQL, LaTeX, Git, OpenCV, Angular <br/>
   Áreas de interés: Inteligencia artificial, Desarrollo Web <br/>
-  Pasatiempos: Pintar al óleo, dibujar, ver videos en Youtube, tejer
+  Pasatiempos: Pintar al óleo, dibujar, ver videos en Youtube, tejer <br/>
   Genero de música preferido: Rock en inglés y español
 
 * <h3>Fabio Alejandro Camargo Díaz (Scrum team ~ Developer)</h3>
