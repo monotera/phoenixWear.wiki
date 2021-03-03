@@ -33,7 +33,7 @@
 * <h3>Paula Juliana Rojas Naranjo (Scrum team ~ Developer)</h3>
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/PaulaJRojas.png?raw=true" width="200px" height="200px">
 
-  Juliana Rojas Naranjo, estudiante de Ingeniería de Sistemas en séptimo semestre en la Pontifica Univerdad Javeriana.
+  Juliana Rojas Naranjo, estudiante de Ingeniería de Sistemas en séptimo semestre en la Pontifica Univerdad Javeriana. <br/>
   Edad: 20 años.<br/>
   Skills: C++, Java, HTML, CSS, JavaScript, UX/UI Design, Problem Solving, SQL, LaTeX, Git, OpenCV <br/>
   Áreas de interés: Inteligencia artificial, Desarrollo Web <br/>
