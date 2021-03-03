@@ -18,17 +18,6 @@
   Género de música preferido: Rock<br/>
 [Página de presentación y contacto(Aún en desarrollo)](https://nelson-mosquera.herokuapp.com/)
 
-
-
-* <h3>Fabio Alejandro Camargo Díaz (Scrum team ~ Developer)</h3>
-<img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/FabioCamargo.png?raw=true" width="200px" height="200px">
-
-   Fabio Alejandro Camargo Díaz, estudiante de Ingeniería de Sistemas y Ciencia de datos de la Pontificia Universidad Javeriana<br>
-Edad: 20 años.<br>
-Lenguajes de programación: Java, Python, C++, Processing, SQL, Octave.<br>
-Pasatiempos: Leer, cocinar y dedicar tiempo al autoaprendizaje<br>
-<a href="https://alejo2300.github.io/MyPresentationPage/"> Página de presentación y contacto(Aún en desarrollo)</a><br>
-Género preferido: Pe-perreito<br>
 * <h3>Carlos Andrés Erazo Garzón (Scrum team ~ Developer)</h3>
 
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/CarlosAErazo.png?raw=true" width="200px" height="200px">
@@ -41,11 +30,28 @@ Género preferido: Pe-perreito<br>
   Pasatiempos: Ver series, Leer libros, Aprendizaje autonomo, League of legends (Platino)<br/>
   Genero de musica preferido: Metal<br/>
 
+* <h3>Paula Juliana Rojas Naranjo (Scrum team ~ Developer)</h3>
+<img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/PaulaJRojas.png?raw=true" width="200px" height="200px">
+
+  Juliana Rojas Naranjo, estudiante de Ingeniería de Sistemas en séptimo semestre en la Pontifica Univerdad Javeriana.
+  Edad: 20 años.<br/>
+  Skills: C++, Java, HTML, CSS, JavaScript, UX/UI Design, Problem Solving, SQL, LaTeX, Git, OpenCV <br/>
+  Áreas de interés: Inteligencia artificial, Desarrollo Web <br/>
+  Pasatiempos: Pintar al óleo, dibujar, ver videos en Youtube, tejer.
+  Genero de música preferido: Rock en inglés y español.
+
+* <h3>Fabio Alejandro Camargo Díaz (Scrum team ~ Developer)</h3>
+<img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/FabioCamargo.png?raw=true" width="200px" height="200px">
+
+   Fabio Alejandro Camargo Díaz, estudiante de Ingeniería de Sistemas y Ciencia de datos de la Pontificia Universidad Javeriana<br>
+Edad: 20 años.<br>
+Lenguajes de programación: Java, Python, C++, Processing, SQL, Octave.<br>
+Pasatiempos: Leer, cocinar y dedicar tiempo al autoaprendizaje<br>
+<a href="https://alejo2300.github.io/MyPresentationPage/"> Página de presentación y contacto(Aún en desarrollo)</a><br>
+Género preferido: Pe-perreito<br>
+
 * <h3>Camilo Andrés García Silva (Scrum team ~ Developer)</h3>
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/CamiloGarcia.png?raw=true" width="200px" height="200px">
 
   Camilo García estudiante de Ingeniería de Sistemas en séptimo semestre en la Pontificia Universidad Javeriana.
-* <h3>Paula Juliana Rojas Naranjo (Scrum team ~ Developer)</h3>
-<img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/PaulaJRojas.png?raw=true" width="200px" height="200px">
 
-  Juliana Rojas, estudiante de Ingeniería de Sistemas en séptimo semestre en la Pontifica Univerdad Javeriana.
