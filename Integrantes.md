@@ -1,5 +1,5 @@
 # Organigrama
-<img src="https://raw.githubusercontent.com/FundIngSoft2021-10/phoenixWear/feature/docs/Extra%20imgs/Organigrama.PNG" width="900px" height="400px">
+<img src="https://raw.githubusercontent.com/FundIngSoft2021-10/phoenixWear/feature/docs/Extra%20imgs/Organigrama.png" width="900px" height="400px">
 
 # Integrantes
 * <h3>Juan Carlos Suárez Motta (Product owner ~ Developer)</h3>
