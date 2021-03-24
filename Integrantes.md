@@ -3,7 +3,7 @@
 
 # Integrantes
 
-* <h3>Paula Juliana Rojas Naranjo (Scrum team ~ Developer)</h3>
+* <h3>Paula Juliana Rojas Naranjo (Product Owner ~ Developer)</h3>
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/PaulaJRojas.png?raw=true" width="200px" height="200px">
 
   Juliana Rojas Naranjo, estudiante de Ingeniería de Sistemas en séptimo semestre en la Pontifica Univerdad Javeriana <br/>
@@ -36,7 +36,7 @@
   Pasatiempos: Ver series, Leer libros, Aprendizaje autonomo, League of legends (Platino)<br/>
   Genero de musica preferido: Metal<br/>
 
-* <h3>Juan Carlos Suárez Motta (Scrum team ~ Developer</h3>
+* <h3>Juan Carlos Suárez Motta (Scrum team ~ Developer)</h3>
 <img src="https://github.com/FundIngSoft2021-10/phoenixWear/blob/feature/docs/Profile%20images/JuanCMotta.png?raw=true" width="200px" height="200px">
 
   Juan Carlos Suárez Motta, estudiante de Ingeniería de Sistemas y Derecho de la Pontificia Universidad Javeriana.
